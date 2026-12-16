@@ -1,0 +1,28 @@
+[{
+  "_id": {
+    "$oid": "6b1c463d6ffced4cc6282e4d"
+  },
+  "name": "Accessories",
+  "description": "Scarves, hats, socks, bags and headbands."
+},
+{
+  "_id": {
+    "$oid": "6b1c463d6ffced4cc6282e4e"
+  },
+  "name": "Clothing",
+  "description": "Handmade sweaters, cardigans and other garments."
+},
+{
+  "_id": {
+    "$oid": "6b1c463d6ffced4cc6282e4f"
+  },
+  "name": "Home Decor",
+  "description": "Blankets, cushions, coasters and household items."
+},
+{
+  "_id": {
+    "$oid": "6b1c463d6ffced4cc6282e50"
+  },
+  "name": "Amigurumi",
+  "description": "Handmade stuffed toys."
+}]

@@ -1,0 +1,498 @@
+/*general*/
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    background-color: #F7F3EB;
+    color: #493C35;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+main{
+    max-width: 1200px;
+	min-height: 80vh;
+    margin: auto;
+    padding: 30px;
+}
+h1, h2, h3{
+    font-family: Georgia, serif;
+    color: #493C35;
+}
+h2{
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+h3{
+    font-size: 24px;
+}
+p{
+    line-height: 1.8;
+}
+
+a{
+    text-decoration: none;
+    color: #493C35;
+}
+img{
+    max-width: 100%;
+    display: block;
+}
+section{
+    margin-bottom: 50px;
+}
+
+/*header and navigation*/
+header{
+    background-color: #493C35;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+header h1{
+    color: #F7F3EB;
+    font-size: 32px;
+    margin: 0;
+    letter-spacing: 1px;
+}
+nav{
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+nav a{
+    color: #F7F3EB;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+nav a:hover{
+    color: #D9B8AD;
+}
+
+/*buttons*/
+.button, button{
+    display: inline-block;
+    background-color: #A8B5A2;
+    color: #493C35;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 24px;
+    font-size: 15px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.button:hover, button:hover{
+    background-color: #D9B8AD;
+}
+a:focus-visible, button:focus-visible{
+    outline: 3px solid #796C60;
+    outline-offset: 3px;
+}
+
+/*homepage hero*/
+.hero{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 40px 0;
+}
+.hero-text{
+    flex: 1;
+}
+.hero-text h2{
+    font-size: 52px;
+    line-height: 1.2;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+.hero-text p{
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+.hero img{
+    width: 48%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/*knitting and crochet*/
+.about{
+    text-align: center;
+}
+.craft-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+.craft-card{
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+.craft-card img{
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.craft-card h3{
+    margin-bottom: 10px;
+}
+.craft-card p{
+    margin-bottom: 20px;
+}
+
+/*feutured projects*/
+.featured{
+    text-align: center;
+}
+.featured h2{
+    margin-bottom: 10px;
+}
+.featured > .button{
+    margin-top: 30px;
+}
+
+/*project card and grid*/
+.project-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 25px;
+}
+.project-card{
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+	display: flex;
+    flex-direction: column;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.project-card:hover{
+    transform: translateY(-5px);
+	box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+.project-card img{
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+.project-card-content{
+    padding: 20px;
+	flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.project-card-content h3{
+    font-size: 22px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+.project-card-content p{
+    margin: 6px 0;
+    font-size: 15px;
+}
+.project-card-content .button{
+    margin-top: auto;
+	align-self: flex-start;
+}
+.project-card-content p:last-of-type{
+    margin-bottom: 20px;
+}
+
+/*difficulty levels*/
+.difficulty{
+    display: inline-block;
+    padding: 5px 12px;
+	margin: 8px 0;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+.beginner{
+    background-color: #DDE8D9;
+    color: #354D32;
+}
+.intermediate{
+    background-color: #F0E1C8;
+    color: #795C35;
+}
+.advanced{
+    background-color: #EBD0CA;
+    color: #80463B;
+}
+
+/*project library page*/
+.page-title{
+    text-align: center;
+    padding: 20px 0;
+    margin-bottom: 25px;
+}
+.page-title h2{
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+.page-title p {
+    font-size: 17px;
+}
+
+/*search and filters*/
+.filters{
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    margin-bottom: 30px;
+}
+.filter-item{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.filter-item label{
+    font-weight: bold;
+    font-size: 14px;
+}
+.filter-item input, .filter-item select{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #C5A88B;
+    border-radius: 6px;
+    background-color: #F7F3EB;
+    color: #493C35;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+.filter-item input:focus,.filter-item select:focus{
+    outline: 2px solid #A8B5A2;
+    outline-offset: 1px;
+}
+.filter-item input::placeholder{
+    color: #796C60;
+}
+#resetFilters{
+    width: fit-content;
+}
+#resultCount{
+    font-weight: bold;
+    color: #796C60;
+	margin-bottom: 10px;
+}
+#status{
+    text-align: center;
+    color: #796C60;
+}
+#status:empty{
+    display: none;
+}
+
+/*details: back button*/
+.back-button{
+    display: inline-block;
+    background-color: #D9B8AD;
+    padding: 10px 20px;
+    border-radius: 6px;
+    margin-bottom: 25px;
+    font-weight: bold;
+	transition: background-color 0.3s;
+}
+.back-button:hover{
+    background-color: #A8B5A2;
+}
+
+/*details: Image and information */
+.project-details{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+.project-image img{
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.project-image img[hidden]{
+    display: none;
+}
+.project-information{
+    min-width: 0;
+}
+.project-information h2{
+    font-size: 36px;
+    margin-top: 0;
+	margin-bottom: 20px;
+}
+.project-information p{
+    border-bottom: 1px solid #E8DED3;
+    padding-bottom: 10px;
+    margin: 12px 0;
+}
+.project-information strong{
+    margin-right: 5px;
+}
+#tools {
+    line-height: 1.8;
+}
+#estimatedCost{
+    color: #536A4C;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+/*description*/
+.description{
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+.description h2{
+    margin-top: 0;
+	margin-bottom: 15px;
+}
+.description p{
+    margin-bottom: 0;
+}
+
+/*yarn cost comparison chart*/
+.cost-comparison{
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+.cost-comparison h2{
+    margin-top: 0;
+}
+.chart-container{
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    height: 350px;
+    margin: 30px auto;
+}
+.cost-comparison > p:last-child{
+    font-size: 14px;
+    color: #796C60;
+    font-style: italic;
+}
+
+/*tablet*/
+@media screen and (max-width: 900px){
+    header{
+        flex-direction: column;
+        text-align: center;
+    }
+    nav{
+        justify-content: center;
+    }
+	.hero{
+        gap: 25px;
+    }
+    .hero-text h2{
+        font-size: 40px;
+    }
+    .hero img{
+        height: 350px;
+    }
+    .project-grid{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .filters{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .project-details{
+        gap: 25px;
+    }
+    .project-image img{
+        height: 350px;
+    }
+	.project-information h2{
+        font-size: 30px;
+    }
+
+
+}
+
+
+/*mobile*/
+@media screen and (max-width: 600px) {
+    main{
+        padding: 15px;
+    }
+    header h1{
+        font-size: 28px;
+    }
+    nav{
+        gap: 15px;
+    }
+    nav a{
+        font-size: 14px;
+    }
+	h2{
+        font-size: 26px;
+    }
+    .hero{
+        flex-direction: column;
+        text-align: center;
+        padding: 20px 0;
+    }
+    .hero-text h2{
+        font-size: 36px;
+    }
+	.hero-text p {
+        font-size: 16px;
+    }
+    .hero img{
+        width: 100%;
+        height: 280px;
+    }
+    .craft-container, .project-grid, .filters, .project-details{
+        grid-template-columns: 1fr;
+    }
+	.craft-card img{
+        height: 230px;
+    }
+	.project-card img{
+        height: 260px;
+    }
+    .page-title h2{
+        font-size: 32px;
+    }
+    .project-information h2{
+        font-size: 28px;
+    }
+    .project-image img{
+        height: 320px;
+    }
+    .description, .project-details, .cost-comparison, .filters{
+        padding: 20px;
+    }
+    .chart-container {
+        height: 300px;
+    }
+	 #resetFilters{
+        width: 100%;
+    }
+    section{
+        margin-bottom: 30px;
+    }
+}

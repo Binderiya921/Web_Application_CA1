@@ -1,0 +1,54 @@
+[{
+  "_id": {
+    "$oid": "6b1c65116ffced4cc6282e74"
+  },
+  "name": "Cotton",
+  "material": "Natural fibre",
+  "description": "A breathable, durable and absorbent yarn.",
+  "pricePer50g": 6.5
+},
+{
+  "_id": {
+    "$oid": "6b1c65a96ffced4cc6282e76"
+  },
+  "name": "Wool",
+  "material": "Natural fibre",
+  "description": "A warm and elastic yarn suitable for winter projects.",
+  "pricePer50g": 9.5
+},
+{
+  "_id": {
+    "$oid": "6b1c65e46ffced4cc6282e78"
+  },
+  "name": "Acrylic",
+  "material": "Synthetic fibre",
+  "description": "An affordable and versatile yarn that is easy to maintain.",
+  "pricePer50g": 3
+},
+{
+  "_id": {
+    "$oid": "6b1c66326ffced4cc6282e7a"
+  },
+  "name": "Mohair",
+  "material": "Natural fibre",
+  "description": "A lightweight and fluffy yarn made from Angora goat hair.",
+  "pricePer50g": 12.5
+},
+{
+  "_id": {
+    "$oid": "6b1c667c6ffced4cc6282e7c"
+  },
+  "name": "Alpaca",
+  "material": "Natural fibre",
+  "description": "A soft and warm yarn made from alpaca fibre.",
+  "pricePer50g": 15
+},
+{
+  "_id": {
+    "$oid": "6b1c66b46ffced4cc6282e7e"
+  },
+  "name": "Cashmere",
+  "material": "Natural fibre",
+  "description": "A luxurious, soft and lightweight yarn.",
+  "pricePer50g": 20
+}]

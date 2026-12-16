@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Project Details</title>
+	<link rel="stylesheet" href="css/style.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.9/dist/chart.umd.min.js"></script>
+    <script defer src="js/details.js"></script>
+</head>
+<body>
+	<header>
+        <h1>Knitting and Crocheting</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="patterns.html">All Projects</a>
+            <a href="patterns.html?craftType=Knitting">Knitting</a>
+            <a href="patterns.html?craftType=Crochet">Crochet</a>
+        </nav>
+    </header>
+    <main>
+        <a href="patterns.html" class="back-button">Back to Projects</a>
+        <p id="status" aria-live="polite"></p>
+        <section class="project-details">
+            <div class="project-image">
+                <img id="projectImage" alt="Selected project" hidden>
+            </div>
+
+            <div class="project-information">
+                <h2 id="projectName"></h2>
+                <p>
+                    <strong>Craft Type:</strong>
+                    <span id="craftType"></span>
+                </p>
+
+                <p>
+                    <strong>Category:</strong>
+                    <span id="category"></span>
+                </p>
+
+                <p>
+                    <strong>Difficulty:</strong>
+                    <span id="difficulty"></span>
+                </p>
+
+                <p>
+                    <strong>Yarn Type:</strong>
+                    <span id="yarnType"></span>
+                </p>
+				
+				<p>
+					<strong>Tools:</strong>
+                    <span id="tools"></span>
+                </p>
+                
+				<p>
+                    <strong>Hook / Needle Size:</strong>
+                    <span id="toolSize"></span> mm
+                </p>
+
+                <p>
+                    <strong>Estimated Time:</strong>
+                    <span id="estimatedHours"></span> hours
+                </p>
+
+                <p>
+                    <strong>Yarn Quantity:</strong>
+                    <span id="yarnQuantity"></span> g
+                </p>
+
+                <p>
+                    <strong>Estimated Yarn Cost:</strong>
+                    <span id="estimatedCost"></span>
+                </p>
+            </div>
+        </section>
+
+        <section class="description">
+            <h2>About this project</h2>
+            <p id="description"></p>
+        </section>
+
+        <section class="cost-comparison">
+            <h2>Yarn Cost Comparison</h2>
+            <p>The green bar represents the recommended yarn. Compare the estimated material costs of different yarn types for this project.</p>
+            <div class="chart-container">
+                <canvas id="costChart"></canvas>
+            </div>
+            <p>These costs are estimates. Different yarn materials may not be suitable for every project.</p>
+        </section>
+    </main>
+</body>
+</html>

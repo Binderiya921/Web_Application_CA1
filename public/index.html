@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Knitting and Crocheting</title>
+	<link rel="stylesheet" href="css/style.css">
+    <script defer src="js/home.js"></script>
+</head>
+<body>
+	<header>
+		<h1>Knitting and Crocheting</h1>
+		
+		<nav>
+			<a href="index.html">Home</a>
+			<a href="patterns.html">Projects</a>
+			<a href="patterns.html?craftType=Knitting">Knitting</a>
+            <a href="patterns.html?craftType=Crochet">Crochet</a>
+		</nav>
+	</header>
+	
+	<main>
+		<section class="hero">
+			<div class="hero-text">
+                <h2>Library of Knitting and Crochet projects</h2>
+				<p>This is a library of projects I have personally made</p>
+                <a href="patterns.html" class="button">Explore Projects</a>
+            </div>
+            <img src="images/Crochet_and_knitting_supplies.jpg" alt="Knitting and crochet">
+        </section>
+
+        <section class="about">
+			<h2>Explore My Progress</h2>
+            <div class="craft-container">
+                <article class="craft-card">
+                    <img src="images/knitting.jpg" alt="Knitting">
+                    <h3>Knitting</h3>
+                    <p>I have only started learning to knit the summer of 2026. I haven't made much yet</p>
+                    <a href="patterns.html?craftType=Knitting" class="button">Explore Knitting</a>
+                </article>
+
+                <article class="craft-card">
+                    <img src="images/crochet.jpg" alt="Crochet hook and yarn">
+                    <h3>Crochet</h3>
+                    <p>I have been crocheting for about 5 years. It is one of my favourite hobbies.</p>
+                    <a href="patterns.html?craftType=Crochet" class="button">Explore My Crochet Projects</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="featured">
+            <h2>Featured Projects</h2>
+            <p>Here are some of my projects.</p>
+            <p id="status"></p>
+            <div id="featuredProjects" class="project-grid"> </div>
+            <a href="patterns.html" class="button">View All Projects</a>
+        </section>
+    </main>
+</body>
+</html>

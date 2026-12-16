@@ -1,0 +1,162 @@
+[{
+  "_id": {
+    "$oid": "6b1c57b46ffced4cc6282e59"
+  },
+  "name": "Tote Bag",
+  "craftType": "Crochet",
+  "category": "Accessories",
+  "difficulty": "Intermediate",
+  "yarnType": "Cotton",
+  "tools": [
+    "Crochet hook",
+    "Stich marker",
+    "Sewing needle",
+    "Blocking board"
+  ],
+  "estimatedHours": 6,
+  "description": "A colourful tote bag.",
+  "image": "tote-bag.jpg",
+  "toolSize": 4,
+  "yarnQuantity": 300
+},
+{
+  "_id": {
+    "$oid": "6b1c57f76ffced4cc6282e5b"
+  },
+  "name": "Scarf",
+  "craftType": "Knitting",
+  "category": "Accessories",
+  "difficulty": "Beginner",
+  "yarnType": "Wool",
+  "tools": [
+    "Circular needls",
+    "Stich marker",
+    "Sewing needle"
+  ],
+  "estimatedHours": 4,
+  "description": "A simple knitted scarf suitable for beginners.",
+  "image": "scarf.jpg",
+  "toolSize": 5,
+  "yarnQuantity": 200
+},
+{
+  "_id": {
+    "$oid": "6b1c582f6ffced4cc6282e5d"
+  },
+  "name": "Plane",
+  "craftType": "Crochet",
+  "category": "Amigurumi",
+  "difficulty": "Intermediate",
+  "yarnType": "Faux Fur Polyester",
+  "tools": [
+    "Crochet hook",
+    "Stich marker",
+    "Sewing needle",
+    "Stuffing"
+  ],
+  "estimatedHours": 5,
+  "description": "A crocheted Plane toy.",
+  "image": "plane.jpg",
+  "toolSize": 6.5,
+  "yarnQuantity": 150
+},
+{
+  "_id": {
+    "$oid": "6b1c598a6ffced4cc6282e68"
+  },
+  "name": "Flower Coaster",
+  "craftType": "Crochet",
+  "category": "Home Decor",
+  "difficulty": "Beginner",
+  "yarnType": "Acrylic",
+  "tools": [
+    "Crochet hook",
+    "Stitch marker",
+    "Sewing needle"
+  ],
+  "estimatedHours": 1,
+  "description": "A decorative flower-shaped coaster.",
+  "image": "coaster.jpg",
+  "toolSize": 3.5,
+  "yarnQuantity": 50
+},
+{
+  "_id": {
+    "$oid": "6b1c5f546ffced4cc6282e6a"
+  },
+  "name": "Sweater",
+  "craftType": "Knitting",
+  "category": "Clothing",
+  "difficulty": "Intermediate",
+  "yarnType": "Wool",
+  "tools": [
+    "Circular needles",
+    "Stitch marker",
+    "Sewing needle"
+  ],
+  "estimatedHours": 100,
+  "description": "A knitted sweater featuring cable stitch patterns.",
+  "image": "sweater.jpg",
+  "toolSize": 5.5,
+  "yarnQuantity": 450
+},
+{
+  "_id": {
+    "$oid": "6b1c602e6ffced4cc6282e6c"
+  },
+  "name": "Cardigan",
+  "craftType": "Crochet",
+  "category": "Clothing",
+  "difficulty": "Intermediate",
+  "yarnType": "Cotton",
+  "tools": [
+    "Crochet hook",
+    "Stitch marker",
+    "Sewing needle"
+  ],
+  "estimatedHours": 50,
+  "description": "A comfortable handmade crochet cardigan.",
+  "image": "cardigan.jpg",
+  "toolSize": 4.5,
+  "yarnQuantity": 500
+},
+{
+  "_id": {
+    "$oid": "6b1c613b6ffced4cc6282e6e"
+  },
+  "name": "Star Blanket",
+  "craftType": "Crochet",
+  "category": "Home Decor",
+  "difficulty": "Advanced",
+  "yarnType": "Acrylic",
+  "tools": [
+    "Crochet hook",
+    "Stitch marker",
+    "Sewing needle"
+  ],
+  "estimatedHours": 80,
+  "description": "A star shaped blanket.",
+  "image": "star-blanket.jpg",
+  "toolSize": 4,
+  "yarnQuantity": 1000
+},
+{
+  "_id": {
+    "$oid": "6b1c624c6ffced4cc6282e70"
+  },
+  "name": "Bucket Hat",
+  "craftType": "Crochet",
+  "category": "Accessories",
+  "difficulty": "Beginner",
+  "yarnType": "Cotton",
+  "tools": [
+    "Crochet hook",
+    "Stitch marker",
+    "Sewing needle"
+  ],
+  "estimatedHours": 5,
+  "description": "A lightweight crochet hat for summer.",
+  "image": "bucket-hat.jpg",
+  "toolSize": 4,
+  "yarnQuantity": 120
+}]
