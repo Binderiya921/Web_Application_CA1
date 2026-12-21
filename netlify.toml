@@ -1,0 +1,7 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Plain HTML/CSS/JS front end in public/ with no build step.
+# npm installs dependencies from package-lock.json automatically.
+[build]
+  publish = "public"
+  environment = { NODE_VERSION = "22" }
